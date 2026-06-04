@@ -19,15 +19,12 @@ dnf5 install -y --skip-unavailable --skip-broken \
   bat \
   direnv \
   zoxide \
-  git-delta \
-  tealdeer \
   dua-cli \
   neovim \
   eza \
   yazi \
   zed \
-  coolercontrol \
-  liquidctl \
+  starship \
   ghostty \
   podman-compose \
   @c-development \

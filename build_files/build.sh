@@ -29,6 +29,7 @@ dnf5 install -y --skip-unavailable --skip-broken \
   podman-compose \
   @c-development \
   @development-tools \
-  cmake
+  cmake \
+  akonadi akonadi-calendar ghostty kcalutils kdepim-addons kdepim-runtime kimap kldap korganizer merkuro
 
 systemctl enable podman.socket

@@ -172,6 +172,19 @@ nix profile install nixpkgs#helix nixpkgs#starship nixpkgs#atuin
 
 nix is completely optional - the image already includes comprehensive tooling via fedora and terra repositories.
 
+# KDE Calendar Integration
+
+this image also includes packages to facilitate calendar integration in KDE Plasma. here's the full list:
+- akonadi 
+- akonadi-calendar 
+- kcalutils 
+- kdepim-addons 
+- kdepim-runtime 
+- kimap 
+- kldap 
+- korganizer 
+- merkuro
+
 # Repository Contents
 
 ## Containerfile

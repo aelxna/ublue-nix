@@ -30,6 +30,7 @@ dnf5 install -y --skip-unavailable --skip-broken \
   @c-development \
   @development-tools \
   cmake \
-  akonadi akonadi-calendar ghostty kcalutils kdepim-addons kdepim-runtime kimap kldap korganizer merkuro
+  akonadi akonadi-calendar ghostty kcalutils kdepim-addons kdepim-runtime kimap kldap korganizer merkuro \
+  plasma-oxygen \
 
 systemctl enable podman.socket

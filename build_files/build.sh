@@ -26,6 +26,7 @@ dnf5 install -y --skip-unavailable --skip-broken \
   zed \
   starship \
   ghostty \
+  proton-vpn-gtk-app \
   podman-compose \
   @c-development \
   @development-tools \

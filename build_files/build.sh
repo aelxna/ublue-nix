@@ -14,6 +14,7 @@ dnf5 config-manager setopt terra.enabled=1
 
 echo "Installing extra programs..."
 dnf5 install -y --skip-unavailable --skip-broken \
+  yaru-theme \
   ripgrep \
   fd-find \
   bat \
@@ -26,12 +27,10 @@ dnf5 install -y --skip-unavailable --skip-broken \
   zed \
   starship \
   ghostty \
-  proton-vpn-gtk-app \
   podman-compose \
   @c-development \
   @development-tools \
   cmake \
-  akonadi akonadi-calendar ghostty kcalutils kdepim-addons kdepim-runtime kimap kldap korganizer merkuro \
-  plasma-oxygen \
+  rustup \
 
 systemctl enable podman.socket

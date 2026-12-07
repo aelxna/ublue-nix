@@ -27,6 +27,7 @@ dnf5 install -y --skip-unavailable --skip-broken \
   zed \
   starship \
   ghostty \
+  ghostty-nautilus \
   darkman \
   podman-compose \
   @c-development \
